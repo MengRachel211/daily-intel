@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22 15:14",
+  "updated": "2026-12-23 14:48",
   "brand": "JSAUX",
   "sections": [
     {
@@ -38,12 +38,12 @@
           ]
         },
         {
-          "title": "Nintendo Officially Launches Black Friday Deals on Switch 2 and Games",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaVNxYU8tVHJRamY2Nm1Wc2VpMVpDSEdsM0hUdDRpU0VZb2l4czVPcDBYZ2dsQWtLcTRVaUhfRTBTZDJZcVdTMUVfR0V6U2ZXRk8yNWlQYWhlckxINXRVZ1Z0MkJhWTc0LXN1WGpJVTJIUXBLUEFYcU9yd1RqZXpvSHdHeE9oR1RFSk1F?oc=5",
-          "date": "11/27 16:00",
-          "source": "Polygon.com",
-          "type": "🚀 新品发布",
-          "summary": "Nintendo Officially Launches Black Friday Deals on Switch 2 and Games Polygon.com",
+          "title": "All Switch 2 Bundles",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA3aWJnNGVUOVB0TkpsMzFDbEV1TmpDWFVfejNrOHlkRUVlbW5McVJEdWpJTndOOUVhV01jUGFHWkpBUTM5NGVMbktpZU9TSTEtdXdIQlpVQzgydWx2WUZ3OTlpU1pnVVphYVl2UF9WZi1YZw?oc=5",
+          "date": "12/14 16:00",
+          "source": "IGN",
+          "type": "📰 行业资讯",
+          "summary": "All Switch 2 Bundles IGN",
           "regions": [
             "🌍 全球"
           ]
@@ -73,7 +73,52 @@
         "JSAUX已宣布Steam Machine配件支持计划，需提前布局扩展坞/HDMI线/USB-C线SKU",
         "Steam Frame VR上市后，VR配件可与Quest系列共线开发，降低研发成本"
       ],
-      "items": []
+      "items": [
+        {
+          "title": "Steam Frame Price: $1,059 or $1,299, and What Else You'll Pay",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1RMVMwRVhSaGljUXNfX0gxcXR3S2V3VGZsdERlVHZuSm12cEZVbjJGc1NxTHh2T0dsazlMZGptdElwRU5XdE5B?oc=5",
+          "date": "12/21 16:00",
+          "source": "vr.org",
+          "type": "📰 行业资讯",
+          "summary": "Steam Frame Price: $1,059 or $1,299, and What Else You'll Pay vr.org",
+          "regions": [
+            "🌍 全球"
+          ]
+        },
+        {
+          "title": "Steam Machine Price Holds at $1,049, With No Promise",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYzU1bGRMU0hxRG84UDhRQjA2d25jUEVTRVczbXZud3pqa1Y3ai1saWY1SFhKV2ZVcVFFaC1qTkl2OEpVV2VycG5zclliVzhMNzZpX1lpY3djOWlaS1NUaE94QkVaRlF2Q0ptY3loWWFISF9YQjZjVWZ4SjgzRkJJSHJWVkRhLURFS2haOHln?oc=5",
+          "date": "12/21 11:38",
+          "source": "shattered.io",
+          "type": "📰 行业资讯",
+          "summary": "Steam Machine Price Holds at $1,049, With No Promise shattered.io",
+          "regions": [
+            "🌍 全球"
+          ]
+        },
+        {
+          "title": "Steam Machine Hits 21% in GDC Survey, Next PlayStation 10%",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOME1mQ2JiZGNWWlcyaGRaY3ZISTVsSnAwT0t2RDlBOVFFUTFqc1B6bklSMXFmRFZMRC1HeVBLcS1oRHFQNmZmY3dtLTRoUUV3SnRQdTJTVUZzbm4yNFAxeW9OM0E3VFVYUm9OcWltZ3ZNc2F0bEc5NkRwOGZwVC1xR1pST0VwRW5sSVJxalEtWWtSckxody1YUHkycFRJUV9KNjJJ?oc=5",
+          "date": "12/21 03:29",
+          "source": "shattered.io",
+          "type": "📰 行业资讯",
+          "summary": "Steam Machine Hits 21% in GDC Survey, Next PlayStation 10% shattered.io",
+          "regions": [
+            "🌍 全球"
+          ]
+        },
+        {
+          "title": "Valve Steam Machine Review",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ROXlIUk1aakRMLW5QVmJLR21ndjJuVFNHNE1FUVByOUJlWTVWLUdsOHo5UElYMmxFY3FyYWhUZjNUMFRSai1jeHRVTnJMVmVybGx4NGVuc0FocDNVQklvMjhpc1ZjSTl4Tk5GbHc3aWtyUQ?oc=5",
+          "date": "11/04 16:00",
+          "source": "Cubed3",
+          "type": "📋 评测推荐",
+          "summary": "Valve Steam Machine Review Cubed3",
+          "regions": [
+            "🌍 全球"
+          ]
+        }
+      ]
     },
     {
       "id": "nex",
@@ -207,45 +252,45 @@
       ],
       "items": [
         {
-          "title": "PSVR2 vs Quest 3: Which VR Headset Should You Buy in 2026?",
-          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE0tc0ZmQkljZFpEV3owWEVsNmppWHdyd0l1UUVNUGlteXFfREphME1lbEJtT016WHNnUkJKVUZoU2J5bDhuWEE?oc=5",
-          "date": "12/22 12:26",
+          "title": "Best PC VR Headset 2026: Top Headsets for SteamVR & PC Gaming",
+          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAxeUZ5Q2QyYUFLbmhLSkRzeUhfcDFGb3QwUnFndXZ3dWVEMTdCLVNJYURsME9qTFhPT3R3b1RfMWEtemRoZy1sUA?oc=5",
+          "date": "12/23 07:55",
           "source": "vr.org",
+          "type": "🎮 游戏动态",
+          "summary": "Best PC VR Headset 2026: Top Headsets for SteamVR & PC Gaming vr.org",
+          "regions": [
+            "🌍 全球"
+          ]
+        },
+        {
+          "title": "VR for Beginners 2026: Which Headset to Buy First and What to Play",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE10UnNiQU9NQ1k5aWRNUDZmWnFYdFJNTlNDUmlSUlhyWkoxQjFwdnI0RGF6ZG1Qc3hpRFhSeGlEVndqUEVsTkE?oc=5",
+          "date": "12/22 19:02",
+          "source": "https://vr.org/",
           "type": "📰 行业资讯",
-          "summary": "PSVR2 vs Quest 3: Which VR Headset Should You Buy in 2026? vr.org",
+          "summary": "VR for Beginners 2026: Which Headset to Buy First and What to Play https://vr.org/",
           "regions": [
             "🌍 全球"
           ]
         },
         {
-          "title": "Best Cheap VR Headset 2026: The $349.99 Quest 3S, and What to Skip",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBoSVFyWWFaZGpsLWRJVXBGMzdvUnRyaGxHOHdiM2V6dVIxZzVRWERrWmtkU1R1SUJSc0ExSG9PYmFna05RUTdIVlduVzV2QQ?oc=5",
-          "date": "12/22 09:20",
-          "source": "vr.org",
-          "type": "📋 评测推荐",
-          "summary": "Best Cheap VR Headset 2026: The $349.99 Quest 3S, and What to Skip vr.org",
-          "regions": [
-            "🌍 全球"
-          ]
-        },
-        {
-          "title": "‘VR Games Showcase’ December 2026 Recap: Every Meta Quest VR Game Announcement",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1QTXpzb1Jhblp6X2VRSDZ0eElBWDVDaGhVaDB5bDFZWVRiZVpINVQzaEdPd1RXaUlvd210elNBcndZQU5IZXdjRWY2dXZxMlM1ZFRDMHNNQjdhV25ReXY2c3ZJTE04YkJUTmc?oc=5",
-          "date": "12/09 16:00",
+          "title": "Grab the Perfect Holiday Gift With Our Last Minute Savings on AI Glasses and VR Headsets",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYXdTSjN2REFkQ2wzSDRXdlRBekNfUFFDOTZvY1NCaHhBTVY0M0RMUk9wUlZEM3VyYTVNN2NpOEh3Sng4Y3VuY1U3UTVtVVhBd1piZHFWZld0aWV2ejJiSWJXZGFPeUFqc1Y5SXVHM1ZqV295emwzc2VvUFpLV01CX0ZnMDlEMjZYTDY2MlpjQUV6bWFNR0RyaUxsZVZ5MWlmY1EyY1JYQzN6WDE2eV8wa0x3?oc=5",
+          "date": "12/10 16:00",
           "source": "www.meta.com",
-          "type": "🚀 新品发布",
-          "summary": "‘VR Games Showcase’ December 2026 Recap: Every Meta Quest VR Game Announcement www.meta.com",
+          "type": "📢 促销活动",
+          "summary": "Grab the Perfect Holiday Gift With Our Last Minute Savings on AI Glasses and VR Headsets www.meta.com",
           "regions": [
             "🌍 全球"
           ]
         },
         {
-          "title": "Steam Frame Price: $1,059 or $1,299, and What Else You'll Pay",
-          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1RMVMwRVhSaGljUXNfX0gxcXR3S2V3VGZsdERlVHZuSm12cEZVbjJGc1NxTHh2T0dsazlMZGptdElwRU5XdE5B?oc=5",
-          "date": "12/22 12:05",
-          "source": "vr.org",
+          "title": "Quest 3 Accessories: Python Audit Before You Buy",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbVVNNk1XbmE2ZzlJaC1YWENSQkk4Wno0azhmU1lCdk5pLUFyYm40YTlVY1VVZHN2dzhORFlfUnF1Ul9mZUxOZWVVLVd6OEhIbHBtT2xnbW1BcW1XLTdUeEpfMmtLWWhEa1ZaeGtZVXcyUjdXenNIYUoxX0plbGpSM3ZTa24wU3NsUFE?oc=5",
+          "date": "11/24 16:00",
+          "source": "shattered.io",
           "type": "📰 行业资讯",
-          "summary": "Steam Frame Price: $1,059 or $1,299, and What Else You'll Pay vr.org",
+          "summary": "Quest 3 Accessories: Python Audit Before You Buy shattered.io",
           "regions": [
             "🌍 全球"
           ]
@@ -277,23 +322,23 @@
           ]
         },
         {
-          "title": "An unofficial build of GTA VI has launched on the Lenovo Legion Go S portable console.",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTUlEcWNyUFdlUWctVG9FcUpOTHlhQ2NpQ1B2Um9rU1ZDMTRtMGVKRHgtUmJsZEZCWU1DWUdOT2lsQTZkNy0tMUt6b0w0R3k5Q05CU3R5Vk9zcVBBcGpyMEsyRmdYZWNLRkM0TXFYWnE2N2Z3Z1lXTklvV2VNcVNLWGJpNjhHbkV0eEx5M3A5Rm5HTjdaS21HbUFxSVQxQi1hSjlpMjRRVFVrdXc5bmN4R2tGYw?oc=5",
-          "date": "12/06 16:00",
-          "source": "GameGPU",
-          "type": "🚀 新品发布",
-          "summary": "An unofficial build of GTA VI has launched on the Lenovo Legion Go S portable console. GameGPU",
-          "regions": [
-            "🌍 全球"
-          ]
-        },
-        {
           "title": "Best Gaming Handhelds of 2026",
           "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9WWUt4U1l6TVRxYmMyYWRJdUJlWldSekNJTEc3OTRaVWNRU3F6dGhkNnBUYmlteHhtVUlSUURtdU5HZGYxSjJ0YkxPUkVxMGJsVE5ZV0htYTVCOFot?oc=5",
           "date": "11/19 16:00",
           "source": "Retro Handhelds",
           "type": "🎮 游戏动态",
           "summary": "Best Gaming Handhelds of 2026 Retro Handhelds",
+          "regions": [
+            "🌍 全球"
+          ]
+        },
+        {
+          "title": "An unofficial build of GTA VI has launched on the Lenovo Legion Go S portable console.",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTUlEcWNyUFdlUWctVG9FcUpOTHlhQ2NpQ1B2Um9rU1ZDMTRtMGVKRHgtUmJsZEZCWU1DWUdOT2lsQTZkNy0tMUt6b0w0R3k5Q05CU3R5Vk9zcVBBcGpyMEsyRmdYZWNLRkM0TXFYWnE2N2Z3Z1lXTklvV2VNcVNLWGJpNjhHbkV0eEx5M3A5Rm5HTjdaS21HbUFxSVQxQi1hSjlpMjRRVFVrdXc5bmN4R2tGYw?oc=5",
+          "date": "12/06 16:00",
+          "source": "GameGPU",
+          "type": "🚀 新品发布",
+          "summary": "An unofficial build of GTA VI has launched on the Lenovo Legion Go S portable console. GameGPU",
           "regions": [
             "🌍 全球"
           ]
@@ -324,17 +369,6 @@
         "无线充市场差评集中于充电慢/过热，改善这两点可显著提升评分和复购"
       ],
       "items": [
-        {
-          "title": "Wireless USB C Hub Market in South Korea: Size, Trends and Forecast to 2035",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbzFTcW5uYjJxX1dNdzhMWmF0ajdIYkV3ckxpMmFUeGltUFdCVFRtdDdEc3U4VXJvRjFxUDNkcFVMZ1hKVFMwWldrcmJLUmNSYmR1ZXN3bVJXMFZCeG1DMmY5LXRRTEFrRkZwMW55Y3M1Y3M3dFRPQ0FGT3FZVlQ1cFZhOUZtcVJRX3BYSHpobDZuVF90Z2M0OGprZl8yZVdJWUhsSzN4NzU1NGpVSXlCR3VCSkNJVkMzb1E?oc=5",
-          "date": "11/28 16:00",
-          "source": "IndexBox",
-          "type": "📊 市场动态",
-          "summary": "Wireless USB C Hub Market in South Korea: Size, Trends and Forecast to 2035 IndexBox",
-          "regions": [
-            "🇰🇷 韩国"
-          ]
-        },
         {
           "title": "Docking Station Market Size, Share & Forecast [2026-2034]",
           "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA3cHE0OGdFVi1RblZJSTZ0SkdEVFkwUWluNV9xc2JhTVV4VHlKZE1NNjhQdkFFTU9OcEdVY3czSUVKWDZjVzIxRkVaMnI4S1F6akJRbThaOHhDSEU5S0V0OUZEMlpEYjY0VlBEVzVIVEh6cjV2ZDZKbA?oc=5",
