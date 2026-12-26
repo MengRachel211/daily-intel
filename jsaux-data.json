@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25 15:17",
+  "updated": "2026-12-26 14:54",
   "brand": "JSAUX",
   "sections": [
     {
@@ -98,7 +98,7 @@
         },
         {
           "title": "Shacknews Best Accessory of 2026 - Steam Controller",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU2ZrOVdwNEJSdlJ3ZWRvZzBlUVVvdEtmcFlMUWhzWUlHNlFsYVNGTHVSTEIxZzFQRzhlcE9ZSTBYTzZYeE4wUTdLbnpTdkdGYW4yY29fRkVaVEFTcktGSWt4TURiSHVFMWw1UjlPa2pocGx4bjE2cTVCMXFXcTE1eHlMWDVobTRJZlFaQzZ0b3ZVU2Jf?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORlZvcjdmd1U3bkNzR0FGa21ucDloT1dCaVZEMmFwWUdqdTk3WjExUWdJQWNvYUloVTVEdlNNMTlVMlJZSGhPLXM3TGJMbU5UaElaTVRDVzJwbmRxNXBjSVBNZ0JTOVBLY21udE1vaXk4cExidUZ3Qm5ZVW9lM3N6TnphMVc5Zzl5ci1ORnZkY1h0LUE?oc=5",
           "date": "12/25 00:00",
           "source": "Shacknews",
           "type": "📋 评测推荐",
@@ -250,7 +250,52 @@
         "VR配件复购率高，优先建立价格优势，自然流量最稳定",
         "美国占全球VR设备销量约45%，Amazon US是主战场"
       ],
-      "items": []
+      "items": [
+        {
+          "title": "VR, AR & XR Release Dates 2026: Every Headset, Game, and Accessory Coming Out",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBQZ0xCelplVmJaNHp4Vk5tTjdPS3VLTHlwLVZYaHh0SHJCNG1GWEF4V0FhNURCMHFkZlg0QmkxeDNPei1pMXc?oc=5",
+          "date": "12/26 14:11",
+          "source": "https://vr.org/",
+          "type": "🚀 新品发布",
+          "summary": "VR, AR & XR Release Dates 2026: Every Headset, Game, and Accessory Coming Out https://vr.org/",
+          "regions": [
+            "🌍 全球"
+          ]
+        },
+        {
+          "title": "Upcoming VR Headsets 2027: Release Dates, Prices & Rumors",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51UmpLR3JWdEFkTVVmM29fbUV6YzFPeDFmeEZheFVVTlZtamtLRE5sRTNwTDdydkZTTVVVZ0pCdWdzR3dBUjVtQmVPSThRQUhtUWc?oc=5",
+          "date": "12/26 07:51",
+          "source": "vr.org",
+          "type": "🚀 新品发布",
+          "summary": "Upcoming VR Headsets 2027: Release Dates, Prices & Rumors vr.org",
+          "regions": [
+            "🌍 全球"
+          ]
+        },
+        {
+          "title": "‘VR Games Showcase’ December 2026 Recap: Every Meta Quest VR Game Announcement",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1QTXpzb1Jhblp6X2VRSDZ0eElBWDVDaGhVaDB5bDFZWVRiZVpINVQzaEdPd1RXaUlvd210elNBcndZQU5IZXdjRWY2dXZxMlM1ZFRDMHNNQjdhV25ReXY2c3ZJTE04YkJUTmc?oc=5",
+          "date": "12/09 16:00",
+          "source": "www.meta.com",
+          "type": "🚀 新品发布",
+          "summary": "‘VR Games Showcase’ December 2026 Recap: Every Meta Quest VR Game Announcement www.meta.com",
+          "regions": [
+            "🌍 全球"
+          ]
+        },
+        {
+          "title": "Meta Plans VR Glasses Strap Accessory for Active VR Gaming",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5RUEpMenZkTnh5eFl1X0lVNGRxVm5DcmFXLV95UTZ0ZXczLUZ1dXJwQUhnQ3ZCMUc1TUlDVGJZX0ZaaXY2Rzd3R0ZxQ2M0QWNpSXplSkQ5NE1ZYUZ6U09IZkN0M09pUENLQ19MWEFvSE5CX3pCeEJnam93?oc=5",
+          "date": "09/29 15:00",
+          "source": "Road to VR",
+          "type": "🎮 游戏动态",
+          "summary": "Meta Plans VR Glasses Strap Accessory for Active VR Gaming Road to VR",
+          "regions": [
+            "🌍 全球"
+          ]
+        }
+      ]
     },
     {
       "id": "handheld",
@@ -265,17 +310,6 @@
         "掌机用户黏性高，保护套+散热底座+充电线三件套是标配组合SKU"
       ],
       "items": [
-        {
-          "title": "Best Handheld Gaming Console: 5 Ranked by Use Case [2026]",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOY1dMeGh4Q1l4cVI0bWYtTW1sNGltLWNFLVAtS0d0VmY4anhxLUE4eG5QYk5nZndmYkd3WlNzZVMyQllhWFI0VG1Sb3BSWVlRVW9hUDhjcWhjWGFEN1g5X1UxRmVBc2JrcE5udGc5UVBqRXNDWGthQk1vUlRfRFZaR3NEeEJKYUpDRzFwMHlGWGxsWmxheXV0UA?oc=5",
-          "date": "12/21 16:00",
-          "source": "shattered.io",
-          "type": "🎮 游戏动态",
-          "summary": "Best Handheld Gaming Console: 5 Ranked by Use Case [2026] shattered.io",
-          "regions": [
-            "🌍 全球"
-          ]
-        },
         {
           "title": "Lenovo releasing Legion Go 2 refresh with over 50% faster performance than older model",
           "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaENOWTZOamdxQ1ZIOFVRaVU3X3UxTzE0cXhRbTVEQ3o0S1dGQ2VvUEc5d2xMZU1IVE9fallOUDJpVTI3eDRLQVkyTUhrVEFWcnZVQ0o2eERZY3dsek9JVGJXT0Rkd28waVgza2VsMVQ1UEdXWlFkT2dreEZDOVpGcjhTSTY2RFhIWjhaY2J6LWJQd2REUWhkZ2E2c1F3ZDRabVRyYllMVzNDczVnTG5aVGp1VzlNcFl3UHFhbmJsQUwyM1VXRUY2QmZ3?oc=5",
@@ -305,6 +339,17 @@
           "source": "GameGPU",
           "type": "🚀 新品发布",
           "summary": "An unofficial build of GTA VI has launched on the Lenovo Legion Go S portable console. GameGPU",
+          "regions": [
+            "🌍 全球"
+          ]
+        },
+        {
+          "title": "Best Handheld Gaming Console: 5 Ranked by Use Case [2026]",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOY1dMeGh4Q1l4cVI0bWYtTW1sNGltLWNFLVAtS0d0VmY4anhxLUE4eG5QYk5nZndmYkd3WlNzZVMyQllhWFI0VG1Sb3BSWVlRVW9hUDhjcWhjWGFEN1g5X1UxRmVBc2JrcE5udGc5UVBqRXNDWGthQk1vUlRfRFZaR3NEeEJKYUpDRzFwMHlGWGxsWmxheXV0UA?oc=5",
+          "date": "11/03 16:00",
+          "source": "shattered.io",
+          "type": "🎮 游戏动态",
+          "summary": "Best Handheld Gaming Console: 5 Ranked by Use Case [2026] shattered.io",
           "regions": [
             "🌍 全球"
           ]
