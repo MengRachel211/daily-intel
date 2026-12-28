@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27 14:47",
+  "updated": "2026-12-28 15:38",
   "brand": "JSAUX",
   "sections": [
     {
@@ -75,6 +75,17 @@
       ],
       "items": [
         {
+          "title": "I bloody love my Steam Machine no matter what the internet says, and I hope Valve sticks to its guns",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWkwtWWEtblhFeXFwVTJfT1FlMjNXaVV5ay1hdjlSNEN4aXNUeGdScHlSUlBOWkxNWXpyNHdkeGxXUHBmbFNsV0xub3JiZmN6eTJZU19XdEFNR1o3bEx1S2V3Q01lOUdsUjdBeWZraWwxZWlBbWdtNlpfSDVORzV5VjZhNUZkUGFYSG5NWDkweVgxTGVNM0RxSDhtNzFqVjd5Y1BPbHZSQk1MM285akw0U1hKWkZTRW0zbGJ2cFVKWldPRW41ZnhVM3B2Qi0wTkgwRHM4MTR5SUw2TGhQei04Tzh3?oc=5",
+          "date": "12/26 22:00",
+          "source": "PC Gamer",
+          "type": "🎮 游戏动态",
+          "summary": "I bloody love my Steam Machine no matter what the internet says, and I hope Valve sticks to its guns PC Gamer",
+          "regions": [
+            "🌍 全球"
+          ]
+        },
+        {
           "title": "Steam Frame Price: $1,059 and Valve's 3 Other Devices",
           "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQM0drcHdSejNadi11OU1YaXRXcGJ3ZmFGamlXdHptVUw4WTUtTGdYYXFyQVlpNkxkZWRjcHRzQXQwbmFnXzdSUWd2eGR5WnljZlVpYnl4SDRybVpEMS14ajBnbTZHdFEwMmlfWkxabllwa3hYUTR4RkpCR2ZvUnJrUXNYdVJFdHZkQXhZaTNfdjlRR3NNNlNIZHl5SlhsREdmSDZnSQ?oc=5",
           "date": "12/25 09:43",
@@ -92,17 +103,6 @@
           "source": "https://vr.org/",
           "type": "📰 行业资讯",
           "summary": "Valve Steam Frame: $1,059, Waitlist Open, How to Get One https://vr.org/",
-          "regions": [
-            "🌍 全球"
-          ]
-        },
-        {
-          "title": "Valve Fixes AMD Handhelds and Upgrades Steam Machine With SteamOS 3.10.3",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81WGNOTDBxdzhYVFpIM1FBQ3JRaUtBWlc5UDRmb1d3NWJOalAzQVRRSnRRNGg1cUFiUE8wNlRwaDVqWWstbl9TQ3Z0WTFOblYyeTFPZG9ZR05WVy05ZzVUal91Vk1XTXlDTk9xMGdIejQ3cTBTX1VENGkySS1MTWM?oc=5",
-          "date": "12/27 03:12",
-          "source": "NoobFeed",
-          "type": "📰 行业资讯",
-          "summary": "Valve Fixes AMD Handhelds and Upgrades Steam Machine With SteamOS 3.10.3 NoobFeed",
           "regions": [
             "🌍 全球"
           ]
@@ -215,23 +215,23 @@
           ]
         },
         {
-          "title": "The Best Google Pixel Phone in 2026",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBJdnVmcXZ4cXFncURKa0FDZTFZOFU3YnpRQWZiMlMxZDRLUG92Ql9LaHdIOWkybFFrQXIyUjlja082VEtIcXc1ZjNHOUJCQTdwV0dUcW5NRVJhM0pCVXBNSzRGSkxqanZwTjZydnBZajNrbkYxLXc?oc=5",
-          "date": "08/30 15:00",
-          "source": "Business Insider",
-          "type": "📋 评测推荐",
-          "summary": "The Best Google Pixel Phone in 2026 Business Insider",
-          "regions": [
-            "🌍 全球"
-          ]
-        },
-        {
           "title": "Google Pixel 11 release date, price, specs, and must-know features",
           "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNU1zS210MkUxdnRjZkZoRTBXSTF4NGI2dkVHSjBsbUM1MDBtbnNRVXNTT1IwXzZaQXU0TzBVOEpxVEg0S3dieWswS1ZOanY3VURtY1RZOUEyaVpDUFpiVjZGY25aMVJELVJQSFFDM0RMNmdXdGU0dEJHbDYweXBSNg?oc=5",
           "date": "11/23 16:00",
           "source": "PhoneArena",
           "type": "🚀 新品发布",
           "summary": "Google Pixel 11 release date, price, specs, and must-know features PhoneArena",
+          "regions": [
+            "🌍 全球"
+          ]
+        },
+        {
+          "title": "The Best Google Pixel Phone in 2026",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBJdnVmcXZ4cXFncURKa0FDZTFZOFU3YnpRQWZiMlMxZDRLUG92Ql9LaHdIOWkybFFrQXIyUjlja082VEtIcXc1ZjNHOUJCQTdwV0dUcW5NRVJhM0pCVXBNSzRGSkxqanZwTjZydnBZajNrbkYxLXc?oc=5",
+          "date": "08/30 15:00",
+          "source": "Business Insider",
+          "type": "📋 评测推荐",
+          "summary": "The Best Google Pixel Phone in 2026 Business Insider",
           "regions": [
             "🌍 全球"
           ]
@@ -252,12 +252,12 @@
       ],
       "items": [
         {
-          "title": "Upcoming VR Headsets 2027: Release Dates, Prices & Rumors",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51UmpLR3JWdEFkTVVmM29fbUV6YzFPeDFmeEZheFVVTlZtamtLRE5sRTNwTDdydkZTTVVVZ0pCdWdzR3dBUjVtQmVPSThRQUhtUWc?oc=5",
-          "date": "12/26 07:51",
-          "source": "vr.org",
+          "title": "VR, AR & XR Release Dates 2026: Every Headset, Game, and Accessory Coming Out",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBQZ0xCelplVmJaNHp4Vk5tTjdPS3VLTHlwLVZYaHh0SHJCNG1GWEF4V0FhNURCMHFkZlg0QmkxeDNPei1pMXc?oc=5",
+          "date": "12/26 16:00",
+          "source": "https://vr.org/",
           "type": "🚀 新品发布",
-          "summary": "Upcoming VR Headsets 2027: Release Dates, Prices & Rumors vr.org",
+          "summary": "VR, AR & XR Release Dates 2026: Every Headset, Game, and Accessory Coming Out https://vr.org/",
           "regions": [
             "🌍 全球"
           ]
@@ -274,12 +274,12 @@
           ]
         },
         {
-          "title": "The Best Quest 3 Games, by Meta's Own Player Ratings",
-          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE15RDVQYk5Yc29DNC1KTDFQMm9VSURNZ0RHbXBuMFlZODg5UnJhc2k3Q1BLUFdjc3RvNmtBNHI2SGg4SXZzQWFlVg?oc=5",
-          "date": "12/21 16:00",
+          "title": "Upcoming VR Headsets 2027: Release Dates, Prices & Rumors",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51UmpLR3JWdEFkTVVmM29fbUV6YzFPeDFmeEZheFVVTlZtamtLRE5sRTNwTDdydkZTTVVVZ0pCdWdzR3dBUjVtQmVPSThRQUhtUWc?oc=5",
+          "date": "12/25 16:00",
           "source": "vr.org",
-          "type": "🎮 游戏动态",
-          "summary": "The Best Quest 3 Games, by Meta's Own Player Ratings vr.org",
+          "type": "🚀 新品发布",
+          "summary": "Upcoming VR Headsets 2027: Release Dates, Prices & Rumors vr.org",
           "regions": [
             "🌍 全球"
           ]
